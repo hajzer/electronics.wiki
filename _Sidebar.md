@@ -1,5 +1,5 @@
 **MicroControllers**
-* [Seeed Studio XIAO ESP32C6](https://github.com/hajzer/electronics/wiki/Microcontrollers-%E2%80%90-basic-info)
+* [Seeed Studio XIAO ESP32C6](https://github.com/hajzer/electronics/wiki/Seeed-Studio-XIAO-ESP32C6)
 * [ESP32-C3 super mini](url)
 
 **Integrated Circuits**

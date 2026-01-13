@@ -1,4 +1,4 @@
-# ESP32-C3 super mini
+
 
 
 # Seeed Studio XIAO ESP32C6

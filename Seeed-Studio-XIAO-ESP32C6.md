@@ -1,7 +1,4 @@
 
-
-
-# Seeed Studio XIAO ESP32C6
 ## Specification
 
 
@@ -16,11 +13,10 @@
 * [NuttX supported platforms - Seeed Studio XIAO ESP32C6](https://nuttx.apache.org/docs/latest/platforms/risc-v/esp32c6/boards/esp32c6-xiao/index.html)
 
 ## Onboard
-<img width="1920" height="656" alt="image" src="https://github.com/user-attachments/assets/9ffbf05c-33bd-4f96-b973-8f1d0e77082b" />
+<img width="800" height="297" alt="image" src="https://github.com/user-attachments/assets/10e88b30-81fe-49de-9d7c-f6921d49f594" />
 
 ## PinOut
-<img width="1486" height="1228" alt="pinout-xiao-esp32c6-seeed-studio" src="https://github.com/user-attachments/assets/408bb5f5-8d5e-4e91-8982-e6805c2ec232" />
-
+<img width="800" height="645" alt="image" src="https://github.com/user-attachments/assets/03bae384-2a72-42ca-b77b-fb2cdaf8202a" />
 
 
 

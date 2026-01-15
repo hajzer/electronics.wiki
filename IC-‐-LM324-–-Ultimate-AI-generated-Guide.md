@@ -38,8 +38,7 @@ The **LM324** is a quad (4-channel) general-purpose operational amplifier IC tha
 
 **Standard DIP-14 pinout:**
 
-<img width="336" height="240" alt="image" src="https://github.com/user-attachments/assets/8e6ca735-2cd8-4838-a2ac-9ce7ed45914e" />
-
+<img width="361" height="341" alt="image" src="https://github.com/user-attachments/assets/4ded98e8-8bd5-4c0e-bee5-5965e90a3efa" />
 
 
 | Pin | Name | Function |

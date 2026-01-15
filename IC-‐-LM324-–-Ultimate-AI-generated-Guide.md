@@ -105,22 +105,11 @@ Gain = 1 + R2/R1
 * Gain = 1 + 100k/10k = 11 (or 20.8 dB)
 
 **Circuit:**
-```
-                    R2
-              ┌─────────────┐
-              │             │
-              │        ┌────┴────┐
-         Vin ─┼───────►│+        │
-              │        │  LM324  ├─────► Vout
-              │    ┌──►│-        │
-              │    │   └─────────┘
-              │    │
-              └────┤
-                   │
-                  R1
-                   │
-                  GND
-```
+
+<img width="288" height="172" alt="image" src="https://github.com/user-attachments/assets/feb15c26-fd60-46e7-a765-289afe2c3637" />
+
+This configuration amplifies the input signal without inverting its phase. The gain is determined by the resistors R1 and Rf.
+
 
 **Notes:**
 * Input impedance is very high (typically >1 MΩ)
@@ -146,17 +135,10 @@ Gain = -R2/R1
 * Gain = -100k/10k = -10 (inverted, 20 dB magnitude)
 
 **Circuit:**
-```
-         R1              R2
-   Vin ──────┬───────────────┬────► Vout
-             │               │
-             │          ┌────┘
-             │     ┌───►│-
-             │     │    │  LM324
-             └────►│+   │
-                   │    └────
-                  GND
-```
+
+<img width="353" height="205" alt="image" src="https://github.com/user-attachments/assets/03c73955-86b7-4275-883b-203f1f585b45" />
+
+In this configuration, the input signal is amplified and inverted. The gain is determined by the ratio of Rf to R1.
 
 **Notes:**
 * Input impedance is approximately R1
@@ -176,15 +158,10 @@ Gain = 1
 ```
 
 **Circuit:**
-```
-              ┌──────────────┐
-              │              │
-         Vin ─┼─────────────►│+        │
-              │              │  LM324  ├─────► Vout
-              │          ┌──►│-        │
-              │          │   └─────────┘
-              └──────────┘
-```
+
+<img width="363" height="210" alt="image" src="https://github.com/user-attachments/assets/87812490-21d0-4dc1-a102-5904c9c2e137" />
+
+A unity-gain amplifier where the output voltage follows the input voltage. It has a high input impedance and a low output impedance.
 
 **Uses:**
 * Impedance matching
@@ -278,13 +255,10 @@ Vout = (V2 - V1) × (R2/R1)
 * If V+ < V-, output goes LOW (near GND)
 
 **Circuit:**
-```
-                   ┌─────────┐
-        Vref ─────►│+        │
-                   │  LM324  ├─────► Vout
-         Vin ─────►│-        │
-                   └─────────┘
-```
+
+<img width="361" height="204" alt="image" src="https://github.com/user-attachments/assets/2850c2c1-fd8a-4326-a0ef-31f1767bac1a" />
+
+The LM324 can be used as a comparator, which switches its output between the supply rails based on which of the two inputs is at a higher voltage.
 
 **Example Values:**
 * Vref = 2.5 V (voltage divider from VCC)
@@ -315,27 +289,10 @@ Gain = 1 + R4/R3
 * Cutoff frequency ≈ 1.59 kHz
 
 **Circuit:**
-```
-         R1        R2
-   Vin ─────────────┬───┐
-                    │   │
-           C1       │   C2
-          ───       │  ───
-           │        │   │
-           └────────┼───┤
-                    │   │         R4
-                    │   │    ┌────────┐
-                    │   └───►│+       │
-                    │        │ LM324  ├───► Vout
-                    │    ┌──►│-       │
-                    │    │   └────────┘
-                    │    │
-                    └────┤
-                         │
-                        R3
-                         │
-                        GND
-```
+
+<img width="361" height="204" alt="image" src="https://github.com/user-attachments/assets/21507a87-ed96-405d-86c7-822104c474f5" />
+
+This circuit uses an LM324 to create a first-order active low-pass filter.
 
 ---
 
